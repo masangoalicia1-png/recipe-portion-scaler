@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recipe Portion Scaler</title>
+<style>
+body{font-family:Arial;background:#fff7ed;padding:25px}
+main{max-width:450px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:9px 0;box-sizing:border-box}
+button{background:#ea580c;color:white;border:0;cursor:pointer}
+li{padding:9px;background:#ffedd5;margin:7px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Recipe Portion Scaler</h1>
+<label>Original Servings</label>
+<input id="original" type="number" min="1" value="2">
+<label>Desired Servings</label>
+<input id="desired" type="number" min="1" value="4">
+<label>Ingredient Name</label>
+<input id="ingredient" placeholder="Example: Flour">
+<label>Original Quantity</label>
+<input id="quantity" type="number" min="0" step="any">
+<button id="add">Add Ingredient</button>
+<ul id="list"></ul>
+<p id="message"></p>
+</main>
+<script>
+const original=document.getElementById("original");
+const desired=document.getElementById("desired");
+const ingredient=document.getElementById("ingredient");
+const quantity=document.getElementById("quantity");
+const list=document.getElementById("list");
+const message=document.getElementById("message");
+let items=[];
+
+function render(){
+list.innerHTML="";
+items.forEach(item=>{
+const li=document.createElement("li");
+const scaled=item.quantity*Number(desired.value)/Number(original.value);
+li.textContent=item.name+": "+Number(scaled.toFixed(3));
+list.append(li);
+});
+}
+document.getElementById("add").onclick=()=>{
+const name=ingredient.value.trim();
+const q=Number(quantity.value);
+const o=Number(original.value);
+const d=Number(desired.value);
+if(!name||quantity.value===""||!Number.isFinite(q)||q<0||
+!Number.isFinite(o)||!Number.isInteger(o)||o<1||
+!Number.isFinite(d)||!Number.isInteger(d)||d<1){
+message.textContent="Enter valid recipe details.";
+return;
+}
+items.push({name,quantity:q});
+ingredient.value="";
+quantity.value="";
+message.textContent="Ingredient added.";
+render();
+};
+original.oninput=render;
+desired.oninput=render;
+</script>
+</body>
+</html>

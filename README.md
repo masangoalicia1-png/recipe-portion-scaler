@@ -10,3 +10,5 @@ A simple tool for adjusting recipe quantities.
 
 ## Purpose
 To make recipe scaling easier.
+## Usage
+Enter the original recipe servings and adjust the quantities for your desired portions.

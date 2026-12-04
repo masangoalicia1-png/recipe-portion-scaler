@@ -12,3 +12,5 @@ A simple tool for adjusting recipe quantities.
 To make recipe scaling easier.
 ## Usage
 Enter the original recipe servings and adjust the quantities for your desired portions.
+## Example
+Adjust a recipe from two servings to four servings.

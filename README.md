@@ -16,3 +16,6 @@ Enter the original recipe servings and adjust the quantities for your desired po
 Adjust a recipe from two servings to four servings.
 ## Project Goals
 Simplify ingredient adjustments for different serving sizes.
+## Key Benefits
+- Flexible recipe portions
+- Convenient ingredient adjustments

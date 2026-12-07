@@ -19,3 +19,5 @@ Simplify ingredient adjustments for different serving sizes.
 ## Key Benefits
 - Flexible recipe portions
 - Convenient ingredient adjustments
+## Future Improvements
+- Support additional ingredient measurement units.

@@ -21,3 +21,5 @@ Simplify ingredient adjustments for different serving sizes.
 - Convenient ingredient adjustments
 ## Future Improvements
 - Support additional ingredient measurement units.
+## Usage Tips
+Check ingredient quantities after scaling a recipe.

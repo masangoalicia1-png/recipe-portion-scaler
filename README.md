@@ -23,3 +23,5 @@ Simplify ingredient adjustments for different serving sizes.
 - Support additional ingredient measurement units.
 ## Usage Tips
 Check ingredient quantities after scaling a recipe.
+## Testing Checklist
+- [ ] Verify ingredient quantities when doubling a recipe.
